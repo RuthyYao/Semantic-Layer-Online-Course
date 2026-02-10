@@ -184,11 +184,11 @@ metrics:
     type: derived
     label: "order_gross_profit"
     type_params:
-      expre: revenue - cost
+      expr: revenue - cost
       metrics:
         - name: order_total
           alias: revenue
-        - name: order_cost
+        - name: order_amount
           alias: cost
  #CUMULATIVE METRICS 
   - name: "cumulative_order_amount"
