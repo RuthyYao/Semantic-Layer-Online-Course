@@ -36,6 +36,7 @@ semantic_models:
         expr: customer_id
         agg: count_distinct
 
+
 metrics:
 #SIMPLE TYPE METRICS
   - name: "customers"
